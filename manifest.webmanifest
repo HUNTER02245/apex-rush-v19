@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "APEX RUSH — Open Road",
+  "short_name": "APEX RUSH",
+  "description": "A mobile 3D open-road driving prototype.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070b13",
+  "theme_color": "#070b13",
+  "icons": [
+    {"src": "assets/apex-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
